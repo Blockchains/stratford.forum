@@ -1,0 +1,1 @@
+var e=`2026-12`,t={marketing:`Send me campaigns, events and offers that help this business. I can stop this at any time.`,sharing:`Share my trading name, offers and event participation with other businesses on these streets.`};export{t as n,e as t};

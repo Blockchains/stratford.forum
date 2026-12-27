@@ -1,0 +1,1 @@
+import{t as e}from"./portal-app-DTPSR-jq.js";import{r as t}from"./shell-CtrdS7yo.js";import{D as n,r}from"./index-CPkQkr_u.js";var i=n(),a=function(){let{view:n}=r.useParams();return(0,i.jsx)(t,{children:(0,i.jsx)(e,{view:n})})};export{a as component};
